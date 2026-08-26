@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2C5364,100:00F0FF&height=260&section=header&text=CHAITANYA%20MOHARE&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%C2%B7%20Builder%20of%20Production%20Systems&descAlignY=55&descSize=18&descColor=8be9fd" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2C5364,100:00F0FF&height=260&section=header&text=CHAITANYA%20MOHARE&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%C2%B7%20Builder%20of%20Production%20Systems&descAlignY=55&descSize=18&descColor=8be9fd" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2800&pause=900&color=00F0FF&center=true&vCenter=true&width=750&lines=Building+software+that+real+people+use;MERN+%7C+Python+%7C+FastAPI+%7C+Docker+%7C+AWS;Final+Year+ECE+%40+MIT+Chhatrapati+Sambhajinagar;Chairperson%2C+IETE+Student+Forum" alt="Typing SVG" />
 
