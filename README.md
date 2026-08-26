@@ -59,11 +59,12 @@ MHT-CET counselling platform, live in production. Handled real infrastructure wo
 </td>
 <td width="50%" valign="top">
 
-### 📄 Rivoox
+### 📄 [Rivoox](https://www.rivoox.in/)
 Term-work submission platform in active production use, serving 2,500+ students and 50+ faculty with 2,000+ active users.
 
 `Full Stack` `Production Scale`
 
+[![Live](https://img.shields.io/badge/LIVE-00F0FF?style=flat-square&logo=vercel&logoColor=black)](https://www.rivoox.in/)
 ![Scale](https://img.shields.io/badge/USERS-2000%2B-3FE07A?style=flat-square)
 
 </td>
