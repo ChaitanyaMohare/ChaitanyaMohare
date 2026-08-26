@@ -76,7 +76,6 @@ A genetic-algorithm-based scheduler, adopted by my college. Built after finding 
 
 `Python` `FastAPI` `Genetic Algorithm`
 
-![Adopted](https://img.shields.io/badge/ADOPTED_BY-COLLEGE-4FC3F7?style=flat-square)
 
 </td>
 <td width="50%" valign="top">
