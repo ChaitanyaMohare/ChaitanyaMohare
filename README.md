@@ -92,16 +92,16 @@ Check my pinned repositories for the latest projects I'm building and shipping.
 ## GitHub Stats
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=ChaitanyaMohare&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00F0FF&icon_color=3FE07A&text_color=c9d1d9&count_private=true" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChaitanyaMohare&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00F0FF&text_color=c9d1d9" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=ChaitanyaMohare&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00F0FF&icon_color=3FE07A&text_color=c9d1d9&count_private=true&cache_seconds=1800" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChaitanyaMohare&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00F0FF&text_color=c9d1d9&cache_seconds=1800" height="165"/>
 </div>
 
 <div align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ChaitanyaMohare&theme=tokyonight&hide_border=true&background=0d1117&ring=00F0FF&fire=3FE07A"/>
+<img src="https://streak-stats.demolab.com/?user=ChaitanyaMohare&theme=tokyonight&hide_border=true&background=0d1117&ring=00F0FF&fire=3FE07A"/>
 </div>
 
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ChaitanyaMohare&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=00F0FF&line=3FE07A&point=ffffff" width="95%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ChaitanyaMohare&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=00F0FF&line=3FE07A&point=ffffff&cache_seconds=1800" width="95%"/>
 </div>
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
