@@ -12,11 +12,11 @@
 
 ## About
 
-I'm a final-year Electronics & Computer Engineering student, currently interning as a **Full Stack Developer at OceanSphere Datacore Software**. I like building things that go beyond a demo — platforms that real students, faculty, and users actually rely on day to day.
+I'm a final-year Electronics & Computer Engineering student. I like building things that go beyond a demo — platforms that real students, faculty, and users actually rely on day to day.
 
-Alongside development, I lead as **Chairperson of the IETE Student Forum**, where I've helped organize national-level college events. Right now I'm splitting focus between placement preparation and CAT 2026, while continuing to build and ship.
+Alongside development, I lead as **Chairperson of the IETE Student Forum 2025**, where I've helped organize national-level college events.
 
-I'm aiming to eventually work internationally, with interest in Scandinavia, Germany, and the Netherlands.
+I'm aiming to eventually work internationally.
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
 
@@ -32,8 +32,6 @@ I'm aiming to eventually work internationally, with interest in Scandinavia, Ger
 ![FastAPI](https://img.shields.io/badge/-FASTAPI-0d1117?style=for-the-badge&logo=fastapi&logoColor=00F0FF)
 ![PostgreSQL](https://img.shields.io/badge/-POSTGRESQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=4FC3F7)
 ![Supabase](https://img.shields.io/badge/-SUPABASE-0d1117?style=for-the-badge&logo=supabase&logoColor=3FE07A)
-![Redis](https://img.shields.io/badge/-REDIS-0d1117?style=for-the-badge&logo=redis&logoColor=FF6B6B)
-![Docker](https://img.shields.io/badge/-DOCKER-0d1117?style=for-the-badge&logo=docker&logoColor=4FC3F7)
 ![AWS](https://img.shields.io/badge/-AWS-0d1117?style=for-the-badge&logo=amazonaws&logoColor=FF9900)
 ![Git](https://img.shields.io/badge/-GIT-0d1117?style=for-the-badge&logo=git&logoColor=FF6B6B)
 ![NumPy](https://img.shields.io/badge/-NUMPY-0d1117?style=for-the-badge&logo=numpy&logoColor=4FC3F7)
