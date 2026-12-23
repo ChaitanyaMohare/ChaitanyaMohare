@@ -12,9 +12,9 @@
 
 ## About
 
-I'm a final-year Electronics & Computer Engineering student. I like building things that go beyond a demo — platforms that real students, faculty, and users actually rely on day to day.
+I'm a final-year Electronics & Computer Engineering student, currently intern at Tata Communication as a Project Trainee. I like building things that go beyond a demo — platforms that real students, faculty, and users actually rely on day to day.
 
-Alongside development, I lead as **Chairperson of the IETE Student Forum 2025**, where I've helped organize national-level college events.
+Alongside development, I lead as **Chairperson of the IETE Student Forum 2025-26**, where I've helped organize national-level college events.
 
 I'm aiming to eventually work internationally.
 
